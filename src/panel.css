@@ -1,0 +1,80 @@
+:root {
+  --base: #090f24;
+  --key: #1c2949;
+  --ink: #f2f6ff;
+  --low: #a9bada;
+  --cyan: #57e6ff;
+  --yellow: #ffe659;
+}
+html, body { background: var(--base) !important; }
+#debug-overlay, #pc-control-hint, #pwa-controls { display: none !important; }
+body .page-shell {
+  display: grid !important;
+  grid-template-columns: min(calc(100vw - 330px), calc(94dvh - 30px)) 258px;
+  grid-template-rows: auto;
+  align-content: center !important;
+  align-items: center !important;
+  padding: 20px !important;
+  gap: 30px;
+}
+body .page-shell .game-shell { width: 100% !important; }
+#heian-canvas { outline: none; }
+#pilot {
+  --data: "Cascadia Mono", "SFMono-Regular", Consolas, monospace;
+  width: 100%;
+  color: var(--ink);
+  font: 15px/1.5 "Noto Sans CJK JP", "Yu Gothic UI", sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+#pilot header { font-size: 21px; font-weight: 900; letter-spacing: .035em; }
+#pilot header b { color: var(--yellow); font-family: var(--data); }
+#pilot .mode, #pilot small { font-size: 12px; color: var(--low); }
+#pilot .mode { margin-top: 4px; }
+#pilot #recording.active { color: var(--yellow); }
+#pilot section { border-top: 1px solid var(--key); margin: 20px 0; padding-top: 12px; }
+#pilot .line { display: flex; align-items: center; justify-content: space-between; margin-top: 6px; }
+#pilot strong { display: block; margin: 3px 0 15px; font: bold 39px/1.2 var(--data); color: var(--cyan); }
+#pilot #gain { color: var(--yellow); font-size: 13px; }
+#pilot #stage, #pilot #action { font-weight: 700; font-size: 18px; }
+#pilot .bar { height: 5px; background: var(--key); margin: 9px 0; }
+#pilot .bar div { height: 100%; background: var(--cyan); }
+#pilot .steps, #pilot .speeds { display: flex; gap: 5px; }
+#pilot .steps i { width: 12px; height: 12px; background: var(--key); }
+#pilot .steps .active { background: var(--yellow); }
+#pilot button {
+  background: var(--key);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  border: none;
+  border-radius: 5px;
+  width: 100%;
+  min-height: 40px;
+  cursor: pointer;
+}
+#pilot button[aria-pressed="true"] { background: var(--cyan); color: var(--base); }
+#pilot button:hover { filter: brightness(1.2); }
+#pilot button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+#pilot #pause { margin: 10px 0; color: var(--base); background: var(--yellow); }
+#pilot small { display: block; text-align: center; }
+#pilot #finish { margin-top: 12px; color: var(--low); background: none; }
+#pilot button:disabled { opacity: .7; cursor: default; }
+@media (max-width: 770px) {
+  body .page-shell {
+    grid-template-columns: min(100%, 510px);
+    grid-template-rows: auto auto;
+    gap: 18px;
+    padding: 12px !important;
+    align-content: start !important;
+  }
+  #pilot { display: grid; grid-template-columns: 1fr 1fr; gap: 9px 15px; align-items: center; }
+  #pilot header { font-size: clamp(13px, 3.6vw, 18px); white-space: nowrap; }
+  #pilot .mode { text-align: right; }
+  #pilot section { margin: 0; padding-top: 0; align-self: start; }
+  #pilot strong { font-size: 24px; margin: 0; }
+  #pilot .line, #pilot #gain { font-size: 12px; }
+  #pilot #stage, #pilot #action { font-size: 14px; }
+  #pilot .steps i { width: 8px; height: 8px; }
+  #pilot #finish, #pilot #pause { margin: 0; }
+  #pilot button { font-size: 13px; }
+}

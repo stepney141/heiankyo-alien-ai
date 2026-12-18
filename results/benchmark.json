@@ -1,0 +1,391 @@
+{
+  "version": "v0.40.32",
+  "framesPerGame": 65000,
+  "hunt": {
+    "minimum": 95100,
+    "median": 100650,
+    "maximum": 107100,
+    "reachedFrameLimit": 12,
+    "noLivesLost": 12,
+    "runs": [
+      {
+        "started": "2026-12-12T04:21:27.063Z",
+        "score": 105400,
+        "stage": 33,
+        "lives": 4,
+        "kills": 196,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 0
+      },
+      {
+        "started": "2026-12-12T04:21:39.663Z",
+        "score": 97600,
+        "stage": 31,
+        "lives": 4,
+        "kills": 180,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 0
+      },
+      {
+        "started": "2026-12-12T04:21:50.101Z",
+        "score": 100000,
+        "stage": 32,
+        "lives": 4,
+        "kills": 187,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 0
+      },
+      {
+        "started": "2026-12-12T04:21:59.023Z",
+        "score": 97900,
+        "stage": 31,
+        "lives": 4,
+        "kills": 183,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 0
+      },
+      {
+        "started": "2026-12-12T04:22:08.122Z",
+        "score": 103400,
+        "stage": 33,
+        "lives": 4,
+        "kills": 193,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 0
+      },
+      {
+        "started": "2026-12-12T04:22:17.061Z",
+        "score": 107100,
+        "stage": 34,
+        "lives": 4,
+        "kills": 198,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 0
+      },
+      {
+        "started": "2026-12-12T04:22:26.298Z",
+        "score": 95100,
+        "stage": 30,
+        "lives": 4,
+        "kills": 178,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 0
+      },
+      {
+        "started": "2026-12-12T04:22:36.233Z",
+        "score": 106900,
+        "stage": 34,
+        "lives": 4,
+        "kills": 199,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 0
+      },
+      {
+        "started": "2026-12-12T04:22:46.183Z",
+        "score": 101300,
+        "stage": 33,
+        "lives": 4,
+        "kills": 190,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 0
+      },
+      {
+        "started": "2026-12-12T04:22:56.141Z",
+        "score": 99200,
+        "stage": 32,
+        "lives": 4,
+        "kills": 186,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 0
+      },
+      {
+        "started": "2026-12-12T04:23:06.704Z",
+        "score": 95700,
+        "stage": 30,
+        "lives": 4,
+        "kills": 178,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 0
+      },
+      {
+        "started": "2026-12-12T04:23:16.972Z",
+        "score": 103100,
+        "stage": 33,
+        "lives": 4,
+        "kills": 192,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 0
+      }
+    ]
+  },
+  "center": {
+    "minimum": 87600,
+    "median": 97650,
+    "maximum": 104600,
+    "reachedFrameLimit": 12,
+    "noLivesLost": 12,
+    "runs": [
+      {
+        "started": "2026-12-12T04:27:07.431Z",
+        "score": 104600,
+        "stage": 33,
+        "lives": 4,
+        "kills": 194,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 0
+      },
+      {
+        "started": "2026-12-12T04:27:17.491Z",
+        "score": 104200,
+        "stage": 33,
+        "lives": 4,
+        "kills": 195,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 0
+      },
+      {
+        "started": "2026-12-12T04:27:26.583Z",
+        "score": 101300,
+        "stage": 33,
+        "lives": 4,
+        "kills": 190,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 0
+      },
+      {
+        "started": "2026-12-12T04:27:35.746Z",
+        "score": 96600,
+        "stage": 30,
+        "lives": 4,
+        "kills": 179,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 0
+      },
+      {
+        "started": "2026-12-12T04:27:44.950Z",
+        "score": 100400,
+        "stage": 32,
+        "lives": 4,
+        "kills": 188,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 0
+      },
+      {
+        "started": "2026-12-12T04:27:54.103Z",
+        "score": 97500,
+        "stage": 31,
+        "lives": 4,
+        "kills": 181,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 0
+      },
+      {
+        "started": "2026-12-12T04:28:04.170Z",
+        "score": 97800,
+        "stage": 31,
+        "lives": 4,
+        "kills": 182,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 0
+      },
+      {
+        "started": "2026-12-12T04:28:13.286Z",
+        "score": 100900,
+        "stage": 33,
+        "lives": 4,
+        "kills": 190,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 0
+      },
+      {
+        "started": "2026-12-12T04:28:22.349Z",
+        "score": 87600,
+        "stage": 28,
+        "lives": 4,
+        "kills": 163,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 0
+      },
+      {
+        "started": "2026-12-12T04:28:31.503Z",
+        "score": 90600,
+        "stage": 29,
+        "lives": 4,
+        "kills": 171,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 0
+      },
+      {
+        "started": "2026-12-12T04:28:40.548Z",
+        "score": 96000,
+        "stage": 30,
+        "lives": 4,
+        "kills": 179,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 0
+      },
+      {
+        "started": "2026-12-12T04:28:49.669Z",
+        "score": 87700,
+        "stage": 29,
+        "lives": 4,
+        "kills": 166,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 0
+      }
+    ]
+  },
+  "wait": {
+    "minimum": 5700,
+    "median": 12450,
+    "maximum": 32000,
+    "reachedFrameLimit": 1,
+    "noLivesLost": 1,
+    "runs": [
+      {
+        "started": "2026-12-12T04:11:24.173Z",
+        "score": 9000,
+        "stage": 1,
+        "lives": 0,
+        "kills": 30,
+        "frames": 16940,
+        "reason": "gameOver",
+        "swarms": 1
+      },
+      {
+        "started": "2026-12-12T04:11:27.218Z",
+        "score": 32000,
+        "stage": 5,
+        "lives": 0,
+        "kills": 64,
+        "frames": 50714,
+        "reason": "gameOver",
+        "swarms": 1
+      },
+      {
+        "started": "2026-12-12T04:11:34.175Z",
+        "score": 5700,
+        "stage": 1,
+        "lives": 0,
+        "kills": 19,
+        "frames": 15265,
+        "reason": "gameOver",
+        "swarms": 1
+      },
+      {
+        "started": "2026-12-12T04:11:36.568Z",
+        "score": 19000,
+        "stage": 5,
+        "lives": 0,
+        "kills": 38,
+        "frames": 41302,
+        "reason": "gameOver",
+        "swarms": 1
+      },
+      {
+        "started": "2026-12-12T04:11:42.814Z",
+        "score": 26400,
+        "stage": 6,
+        "lives": 0,
+        "kills": 45,
+        "frames": 50020,
+        "reason": "gameOver",
+        "swarms": 1
+      },
+      {
+        "started": "2026-12-12T04:11:50.010Z",
+        "score": 29400,
+        "stage": 9,
+        "lives": 4,
+        "kills": 54,
+        "frames": 65000,
+        "reason": "frames",
+        "swarms": 1
+      },
+      {
+        "started": "2026-12-12T04:11:59.031Z",
+        "score": 13200,
+        "stage": 2,
+        "lives": 0,
+        "kills": 27,
+        "frames": 17840,
+        "reason": "gameOver",
+        "swarms": 1
+      },
+      {
+        "started": "2026-12-12T04:12:02.158Z",
+        "score": 25000,
+        "stage": 5,
+        "lives": 0,
+        "kills": 50,
+        "frames": 45721,
+        "reason": "gameOver",
+        "swarms": 1
+      },
+      {
+        "started": "2026-12-12T04:12:08.904Z",
+        "score": 6900,
+        "stage": 1,
+        "lives": 0,
+        "kills": 23,
+        "frames": 15025,
+        "reason": "gameOver",
+        "swarms": 1
+      },
+      {
+        "started": "2026-12-12T04:12:11.465Z",
+        "score": 7700,
+        "stage": 2,
+        "lives": 0,
+        "kills": 17,
+        "frames": 22923,
+        "reason": "gameOver",
+        "swarms": 1
+      },
+      {
+        "started": "2026-12-12T04:12:15.199Z",
+        "score": 9700,
+        "stage": 2,
+        "lives": 0,
+        "kills": 21,
+        "frames": 23315,
+        "reason": "gameOver",
+        "swarms": 1
+      },
+      {
+        "started": "2026-12-12T04:12:19.208Z",
+        "score": 11700,
+        "stage": 2,
+        "lives": 0,
+        "kills": 25,
+        "frames": 28832,
+        "reason": "gameOver",
+        "swarms": 1
+      }
+    ]
+  }
+}

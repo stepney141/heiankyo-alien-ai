@@ -1,0 +1,93 @@
+{
+  "version": "v0.40.32",
+  "target": 9999400,
+  "hunt": {
+    "median": 5105900,
+    "maximum": 8501000,
+    "runs": [
+      {
+        "started": "2026-12-12T04:19:38.653Z",
+        "score": 8501000,
+        "stage": 2627,
+        "lives": 0,
+        "kills": 15755,
+        "frames": 5365489,
+        "reason": "gameOver",
+        "swarms": 0,
+        "referenceScore": 8576700
+      },
+      {
+        "started": "2026-12-12T04:19:38.644Z",
+        "score": 3931800,
+        "stage": 1215,
+        "lives": 0,
+        "kills": 7282,
+        "frames": 2496878,
+        "reason": "gameOver",
+        "swarms": 0,
+        "referenceScore": 3963400
+      },
+      {
+        "started": "2026-12-12T04:19:38.652Z",
+        "score": 5105900,
+        "stage": 1578,
+        "lives": 0,
+        "kills": 9462,
+        "frames": 3228413,
+        "reason": "gameOver",
+        "swarms": 0,
+        "referenceScore": 5150600
+      }
+    ]
+  },
+  "center": {
+    "median": 9999550,
+    "maximum": 9999900,
+    "runs": [
+      {
+        "started": "2026-12-12T04:27:01.515Z",
+        "score": 9999900,
+        "stage": 3096,
+        "lives": 4,
+        "kills": 18573,
+        "frames": 6715364,
+        "reason": "target",
+        "swarms": 0,
+        "referenceScore": 10111500
+      },
+      {
+        "started": "2026-12-12T04:27:01.520Z",
+        "score": 4668400,
+        "stage": 1446,
+        "lives": 0,
+        "kills": 8670,
+        "frames": 3121594,
+        "reason": "gameOver",
+        "swarms": 0,
+        "referenceScore": 4719400
+      },
+      {
+        "started": "2026-12-12T04:27:01.500Z",
+        "score": 9999700,
+        "stage": 3095,
+        "lives": 1,
+        "kills": 18564,
+        "frames": 6678266,
+        "reason": "target",
+        "swarms": 0,
+        "referenceScore": 10106000
+      },
+      {
+        "started": "2026-12-12T04:27:01.510Z",
+        "score": 9999400,
+        "stage": 3096,
+        "lives": 2,
+        "kills": 18572,
+        "frames": 6725319,
+        "reason": "target",
+        "swarms": 0,
+        "referenceScore": 10110800
+      }
+    ]
+  }
+}

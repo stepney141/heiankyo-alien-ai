@@ -1,0 +1,19 @@
+{
+  "name": "heiankyo-alien-ai",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node play.js",
+    "verify": "node scripts/verify.js",
+    "test": "node --test",
+    "test:live": "node scripts/live.js",
+    "test:record": "node scripts/record-live.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.66.0"
+  }
+}
